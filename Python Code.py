@@ -14,3 +14,6 @@ print(greeting.say_hello())
 hello = Greeting("Bob")
 print(hello.say_hello())
 
+
+sum([1, 2, 3, 4, 5 ])
+print(sum([1, 2, 3, 4, 5]))
