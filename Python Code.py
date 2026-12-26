@@ -10,3 +10,7 @@ class Greeting:
 
 greeting = Greeting("Alice")
 print(greeting.say_hello())
+
+hello = Greeting("Bob")
+print(hello.say_hello())
+
